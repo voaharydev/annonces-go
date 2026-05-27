@@ -1,0 +1,1 @@
+-- Applied remotely (empty placeholder from CLI); policy is in 20260527033800_allow_read_branches_for_form.sql

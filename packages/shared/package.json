@@ -1,0 +1,16 @@
+{
+  "name": "@annonces/shared",
+  "version": "0.0.0",
+  "private": true,
+  "exports": {
+    "./types/announcements": "./src/types/announcements.ts",
+    "./lib/supabase/client": "./src/lib/supabase/client.ts",
+    "./lib/utils/announcement-datetime": "./src/lib/utils/announcement-datetime.ts",
+    "./lib/utils/export-format": "./src/lib/utils/export-format.ts",
+    "./lib/utils/html": "./src/lib/utils/html.ts",
+    "./lib/utils/attachment": "./src/lib/utils/attachment.ts"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.106.2"
+  }
+}

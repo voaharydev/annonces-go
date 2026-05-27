@@ -1,0 +1,15 @@
+{
+  "name": "annonces-go",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:saisie": "npm run dev -w @annonces/saisie",
+    "dev:admin": "npm run dev -w @annonces/admin -- -p 3001",
+    "build": "npm run build -w @annonces/saisie && npm run build -w @annonces/admin",
+    "lint": "npm run lint -w @annonces/saisie && npm run lint -w @annonces/admin"
+  }
+}
